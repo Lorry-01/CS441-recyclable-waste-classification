@@ -1,0 +1,787 @@
+{
+ "cv": {
+  "Raw pixels + KNN (baseline)": {
+   "cv_acc": 0.5590912197722582,
+   "best_params": {
+    "kneighborsclassifier__n_neighbors": 3
+   }
+  },
+  "Raw pixels + PCA + SVM": {
+   "cv_acc": 0.6683963747214741,
+   "best_params": {
+    "pca__n_components": 200,
+    "svc__C": 1
+   }
+  },
+  "ResNet50 feats + KNN": {
+   "cv_acc": 0.9084658182166144,
+   "best_params": {
+    "kneighborsclassifier__n_neighbors": 3
+   }
+  },
+  "ResNet50 feats + SVM": {
+   "cv_acc": 0.9299003458504776,
+   "best_params": {
+    "svc__C": 10,
+    "svc__kernel": "rbf"
+   }
+  },
+  "MobileNetV2 feats + SVM": {
+   "cv_acc": 0.908463084220743,
+   "best_params": {
+    "svc__C": 10,
+    "svc__kernel": "rbf"
+   }
+  },
+  "ResNet50 feats + LogReg": {
+   "cv_acc": 0.9204954000519459,
+   "best_params": {
+    "logisticregression__C": 0.01
+   }
+  }
+ },
+ "eval": {
+  "TrashNet test": {
+   "Raw pixels + KNN (baseline)": {
+    "accuracy": 0.5167364016736402,
+    "ci95": [
+     0.47280334728033474,
+     0.5606694560669456
+    ],
+    "per_class_recall": {
+     "glass": 0.46,
+     "metal": 0.2073170731707317,
+     "paper": 0.625,
+     "plastic": 0.6145833333333334
+    },
+    "confusion_matrix": [
+     [
+      46,
+      9,
+      23,
+      22
+     ],
+     [
+      24,
+      17,
+      21,
+      20
+     ],
+     [
+      40,
+      8,
+      125,
+      27
+     ],
+     [
+      16,
+      7,
+      14,
+      59
+     ]
+    ]
+   },
+   "Raw pixels + PCA + SVM": {
+    "accuracy": 0.6297071129707112,
+    "ci95": [
+     0.5857740585774058,
+     0.6736401673640168
+    ],
+    "per_class_recall": {
+     "glass": 0.36,
+     "metal": 0.4146341463414634,
+     "paper": 0.84,
+     "plastic": 0.65625
+    },
+    "confusion_matrix": [
+     [
+      36,
+      10,
+      33,
+      21
+     ],
+     [
+      13,
+      34,
+      24,
+      11
+     ],
+     [
+      14,
+      8,
+      168,
+      10
+     ],
+     [
+      11,
+      9,
+      13,
+      63
+     ]
+    ]
+   },
+   "ResNet50 feats + KNN": {
+    "accuracy": 0.9100418410041841,
+    "ci95": [
+     0.8828451882845189,
+     0.9351464435146444
+    ],
+    "per_class_recall": {
+     "glass": 0.86,
+     "metal": 0.926829268292683,
+     "paper": 0.985,
+     "plastic": 0.7916666666666666
+    },
+    "confusion_matrix": [
+     [
+      86,
+      8,
+      1,
+      5
+     ],
+     [
+      5,
+      76,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      197,
+      2
+     ],
+     [
+      14,
+      4,
+      2,
+      76
+     ]
+    ]
+   },
+   "ResNet50 feats + SVM": {
+    "accuracy": 0.9351464435146444,
+    "ci95": [
+     0.9121338912133892,
+     0.9560669456066946
+    ],
+    "per_class_recall": {
+     "glass": 0.89,
+     "metal": 0.926829268292683,
+     "paper": 0.995,
+     "plastic": 0.8645833333333334
+    },
+    "confusion_matrix": [
+     [
+      89,
+      6,
+      1,
+      4
+     ],
+     [
+      2,
+      76,
+      1,
+      3
+     ],
+     [
+      0,
+      1,
+      199,
+      0
+     ],
+     [
+      7,
+      4,
+      2,
+      83
+     ]
+    ]
+   },
+   "MobileNetV2 feats + SVM": {
+    "accuracy": 0.9142259414225942,
+    "ci95": [
+     0.8870292887029289,
+     0.9393305439330544
+    ],
+    "per_class_recall": {
+     "glass": 0.87,
+     "metal": 0.8780487804878049,
+     "paper": 0.98,
+     "plastic": 0.8541666666666666
+    },
+    "confusion_matrix": [
+     [
+      87,
+      8,
+      0,
+      5
+     ],
+     [
+      4,
+      72,
+      3,
+      3
+     ],
+     [
+      0,
+      1,
+      196,
+      3
+     ],
+     [
+      6,
+      4,
+      4,
+      82
+     ]
+    ]
+   },
+   "ResNet50 feats + LogReg": {
+    "accuracy": 0.9246861924686193,
+    "ci95": [
+     0.899581589958159,
+     0.9476987447698745
+    ],
+    "per_class_recall": {
+     "glass": 0.88,
+     "metal": 0.8780487804878049,
+     "paper": 0.995,
+     "plastic": 0.8645833333333334
+    },
+    "confusion_matrix": [
+     [
+      88,
+      3,
+      2,
+      7
+     ],
+     [
+      3,
+      72,
+      2,
+      5
+     ],
+     [
+      0,
+      0,
+      199,
+      1
+     ],
+     [
+      8,
+      3,
+      2,
+      83
+     ]
+    ]
+   }
+  },
+  "My photos": {
+   "Raw pixels + KNN (baseline)": {
+    "accuracy": 0.2916666666666667,
+    "ci95": [
+     0.20833333333333334,
+     0.3854166666666667
+    ],
+    "ci95_item": [
+     0.20833333333333334,
+     0.375
+    ],
+    "per_class_recall": {
+     "glass": 0.5416666666666666,
+     "metal": 0.0,
+     "paper": 0.3333333333333333,
+     "plastic": 0.2916666666666667
+    },
+    "confusion_matrix": [
+     [
+      13,
+      0,
+      7,
+      4
+     ],
+     [
+      15,
+      0,
+      7,
+      2
+     ],
+     [
+      11,
+      2,
+      8,
+      3
+     ],
+     [
+      7,
+      6,
+      4,
+      7
+     ]
+    ]
+   },
+   "Raw pixels + PCA + SVM": {
+    "accuracy": 0.28125,
+    "ci95": [
+     0.19791666666666666,
+     0.375
+    ],
+    "ci95_item": [
+     0.1875,
+     0.3854166666666667
+    ],
+    "per_class_recall": {
+     "glass": 0.20833333333333334,
+     "metal": 0.041666666666666664,
+     "paper": 0.5833333333333334,
+     "plastic": 0.2916666666666667
+    },
+    "confusion_matrix": [
+     [
+      5,
+      0,
+      14,
+      5
+     ],
+     [
+      4,
+      1,
+      12,
+      7
+     ],
+     [
+      3,
+      3,
+      14,
+      4
+     ],
+     [
+      3,
+      5,
+      9,
+      7
+     ]
+    ]
+   },
+   "ResNet50 feats + KNN": {
+    "accuracy": 0.71875,
+    "ci95": [
+     0.625,
+     0.8020833333333334
+    ],
+    "ci95_item": [
+     0.59375,
+     0.8333333333333334
+    ],
+    "per_class_recall": {
+     "glass": 0.7083333333333334,
+     "metal": 0.5416666666666666,
+     "paper": 0.875,
+     "plastic": 0.75
+    },
+    "confusion_matrix": [
+     [
+      17,
+      5,
+      2,
+      0
+     ],
+     [
+      9,
+      13,
+      2,
+      0
+     ],
+     [
+      1,
+      2,
+      21,
+      0
+     ],
+     [
+      2,
+      2,
+      2,
+      18
+     ]
+    ]
+   },
+   "ResNet50 feats + SVM": {
+    "accuracy": 0.6979166666666666,
+    "ci95": [
+     0.6041666666666666,
+     0.7916666666666666
+    ],
+    "ci95_item": [
+     0.5833333333333334,
+     0.8020833333333334
+    ],
+    "per_class_recall": {
+     "glass": 0.7083333333333334,
+     "metal": 0.5416666666666666,
+     "paper": 1.0,
+     "plastic": 0.5416666666666666
+    },
+    "confusion_matrix": [
+     [
+      17,
+      3,
+      4,
+      0
+     ],
+     [
+      6,
+      13,
+      5,
+      0
+     ],
+     [
+      0,
+      0,
+      24,
+      0
+     ],
+     [
+      1,
+      1,
+      9,
+      13
+     ]
+    ]
+   },
+   "MobileNetV2 feats + SVM": {
+    "accuracy": 0.75,
+    "ci95": [
+     0.6666666666666666,
+     0.8333333333333334
+    ],
+    "ci95_item": [
+     0.625,
+     0.8645833333333334
+    ],
+    "per_class_recall": {
+     "glass": 0.7916666666666666,
+     "metal": 0.625,
+     "paper": 0.875,
+     "plastic": 0.7083333333333334
+    },
+    "confusion_matrix": [
+     [
+      19,
+      4,
+      0,
+      1
+     ],
+     [
+      7,
+      15,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      21,
+      3
+     ],
+     [
+      3,
+      2,
+      2,
+      17
+     ]
+    ]
+   },
+   "ResNet50 feats + LogReg": {
+    "accuracy": 0.7916666666666666,
+    "ci95": [
+     0.7083333333333334,
+     0.8645833333333334
+    ],
+    "ci95_item": [
+     0.6875,
+     0.8958333333333334
+    ],
+    "per_class_recall": {
+     "glass": 0.9583333333333334,
+     "metal": 0.5,
+     "paper": 1.0,
+     "plastic": 0.7083333333333334
+    },
+    "confusion_matrix": [
+     [
+      23,
+      1,
+      0,
+      0
+     ],
+     [
+      8,
+      12,
+      3,
+      1
+     ],
+     [
+      0,
+      0,
+      24,
+      0
+     ],
+     [
+      1,
+      1,
+      5,
+      17
+     ]
+    ]
+   }
+  }
+ },
+ "mcnemar": {
+  "TrashNet test": [
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "Raw pixels + PCA + SVM",
+    "only_A_right": 44,
+    "only_B_right": 98,
+    "p": 6.816420224128755e-06,
+    "p_holm": 4.771494156890129e-05
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "ResNet50 feats + KNN",
+    "only_A_right": 14,
+    "only_B_right": 202,
+    "p": 7.318945407213592e-44,
+    "p_holm": 8.78273448865631e-43
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "ResNet50 feats + SVM",
+    "only_A_right": 7,
+    "only_B_right": 207,
+    "p": 2.9027638149394778e-52,
+    "p_holm": 4.3541457224092167e-51
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 11,
+    "only_B_right": 201,
+    "p": 2.4033315449931407e-46,
+    "p_holm": 3.124331008491083e-45
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 11,
+    "only_B_right": 206,
+    "p": 9.752446667104091e-48,
+    "p_holm": 1.3653425333945726e-46
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "ResNet50 feats + KNN",
+    "only_A_right": 16,
+    "only_B_right": 150,
+    "p": 1.7996612706363048e-28,
+    "p_holm": 1.4397290165090439e-27
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "ResNet50 feats + SVM",
+    "only_A_right": 11,
+    "only_B_right": 157,
+    "p": 3.0981890375328653e-34,
+    "p_holm": 3.408007941286152e-33
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 12,
+    "only_B_right": 148,
+    "p": 5.726735069427262e-31,
+    "p_holm": 5.154061562484536e-30
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 9,
+    "only_B_right": 150,
+    "p": 4.134551281994592e-34,
+    "p_holm": 4.134551281994592e-33
+   },
+   {
+    "A": "ResNet50 feats + KNN",
+    "B": "ResNet50 feats + SVM",
+    "only_A_right": 11,
+    "only_B_right": 23,
+    "p": 0.05761267291381955,
+    "p_holm": 0.3456760374829173
+   },
+   {
+    "A": "ResNet50 feats + KNN",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 19,
+    "only_B_right": 21,
+    "p": 0.8746293123804207,
+    "p_holm": 1.0
+   },
+   {
+    "A": "ResNet50 feats + KNN",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 15,
+    "only_B_right": 22,
+    "p": 0.3240086000878364,
+    "p_holm": 1.0
+   },
+   {
+    "A": "ResNet50 feats + SVM",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 21,
+    "only_B_right": 11,
+    "p": 0.11018416518345475,
+    "p_holm": 0.5509208259172738
+   },
+   {
+    "A": "ResNet50 feats + SVM",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 12,
+    "only_B_right": 7,
+    "p": 0.359283447265625,
+    "p_holm": 1.0
+   },
+   {
+    "A": "MobileNetV2 feats + SVM",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 16,
+    "only_B_right": 21,
+    "p": 0.5113757815852296,
+    "p_holm": 1.0
+   }
+  ],
+  "My photos": [
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "Raw pixels + PCA + SVM",
+    "only_A_right": 12,
+    "only_B_right": 11,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "ResNet50 feats + KNN",
+    "only_A_right": 6,
+    "only_B_right": 47,
+    "p": 5.805322444984995e-09,
+    "p_holm": 4.644257955987996e-08
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "ResNet50 feats + SVM",
+    "only_A_right": 4,
+    "only_B_right": 43,
+    "p": 2.781192165457469e-09,
+    "p_holm": 2.503072948911722e-08
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 7,
+    "only_B_right": 51,
+    "p": 2.4021645783633976e-09,
+    "p_holm": 2.4021645783633975e-08
+   },
+   {
+    "A": "Raw pixels + KNN (baseline)",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 1,
+    "only_B_right": 49,
+    "p": 9.059419880941277e-14,
+    "p_holm": 1.2683187833317788e-12
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "ResNet50 feats + KNN",
+    "only_A_right": 2,
+    "only_B_right": 44,
+    "p": 3.0752289603697136e-11,
+    "p_holm": 3.6902747524436563e-10
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "ResNet50 feats + SVM",
+    "only_A_right": 2,
+    "only_B_right": 42,
+    "p": 1.1266365618212149e-10,
+    "p_holm": 1.2393002180033363e-09
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 3,
+    "only_B_right": 48,
+    "p": 1.9674928353197174e-11,
+    "p_holm": 2.5577406859156326e-10
+   },
+   {
+    "A": "Raw pixels + PCA + SVM",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 1,
+    "only_B_right": 50,
+    "p": 4.618527782440651e-14,
+    "p_holm": 6.927791673660977e-13
+   },
+   {
+    "A": "ResNet50 feats + KNN",
+    "B": "ResNet50 feats + SVM",
+    "only_A_right": 13,
+    "only_B_right": 11,
+    "p": 0.8388197422027588,
+    "p_holm": 1.0
+   },
+   {
+    "A": "ResNet50 feats + KNN",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 7,
+    "only_B_right": 10,
+    "p": 0.629058837890625,
+    "p_holm": 1.0
+   },
+   {
+    "A": "ResNet50 feats + KNN",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 7,
+    "only_B_right": 14,
+    "p": 0.18924713134765625,
+    "p_holm": 1.0
+   },
+   {
+    "A": "ResNet50 feats + SVM",
+    "B": "MobileNetV2 feats + SVM",
+    "only_A_right": 9,
+    "only_B_right": 14,
+    "p": 0.4048728942871094,
+    "p_holm": 1.0
+   },
+   {
+    "A": "ResNet50 feats + SVM",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 3,
+    "only_B_right": 12,
+    "p": 0.03515625,
+    "p_holm": 0.24609375
+   },
+   {
+    "A": "MobileNetV2 feats + SVM",
+    "B": "ResNet50 feats + LogReg",
+    "only_A_right": 8,
+    "only_B_right": 12,
+    "p": 0.5034446716308594,
+    "p_holm": 1.0
+   }
+  ]
+ }
+}

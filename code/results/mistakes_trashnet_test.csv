@@ -1,0 +1,560 @@
+model,path,true,pred
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic155.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass422.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass179.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass480.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic368.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal79.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass134.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal270.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass432.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal102.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass361.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper153.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard215.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper263.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper332.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass272.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass121.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal145.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard294.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal298.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic356.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard326.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper284.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper384.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass7.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass273.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal83.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass40.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard34.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard218.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper410.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic443.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper286.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass189.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard204.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal173.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal82.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard92.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass390.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass261.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal201.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal286.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass458.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic372.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal165.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic117.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard73.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal353.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass162.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass248.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal104.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard153.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic113.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper174.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard187.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass360.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard206.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass391.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass325.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper92.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard217.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal274.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic124.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass335.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass400.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic34.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal54.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard172.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic137.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic160.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass45.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass84.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass445.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal133.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard120.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper37.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal381.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper142.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal39.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper344.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal42.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper327.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal285.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper100.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass204.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass88.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper454.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal266.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass194.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic174.jpg,plastic,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic173.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass164.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal340.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper207.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal180.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper55.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal260.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal186.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass60.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal372.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal255.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper240.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass51.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal408.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal55.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass349.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper362.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal48.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass264.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard339.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal287.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic454.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal59.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper588.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic416.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper403.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper307.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard23.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal251.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal122.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper49.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal92.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard195.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass275.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic239.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper502.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper159.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic318.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic118.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic297.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass99.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal211.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass330.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass128.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper180.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic221.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard179.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper421.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic435.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard72.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal309.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal184.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard353.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal296.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal305.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper441.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper16.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal394.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass217.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal383.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic402.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper533.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass85.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass382.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal20.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal302.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic68.jpg,plastic,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper394.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal214.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass147.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard50.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic249.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard42.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard112.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper302.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal166.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal247.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal68.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper537.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic98.jpg,plastic,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper353.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper29.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal119.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass53.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal244.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal193.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass59.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal32.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal128.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper43.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass389.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal81.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic397.jpg,plastic,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass463.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper190.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass208.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass259.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper267.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal94.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic334.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper548.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper538.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal112.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic328.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass133.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal49.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper529.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper83.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic398.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal21.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard145.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper140.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal183.jpg,metal,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard59.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass403.jpg,glass,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal40.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper80.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic465.jpg,plastic,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal5.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic312.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic470.jpg,plastic,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard190.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper113.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic206.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic35.jpg,plastic,paper
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass495.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass175.jpg,glass,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard284.jpg,paper,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper227.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic450.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper14.jpg,paper,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass124.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/paper/paper112.jpg,paper,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic1.jpg,plastic,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal389.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal19.jpg,metal,glass
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal249.jpg,metal,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass181.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic127.jpg,plastic,metal
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/glass/glass456.jpg,glass,plastic
+"Raw pixels + KNN (baseline)",/home/user/data_dl/trashnet/dataset-resized/metal/metal218.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic155.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass422.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass179.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic368.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass432.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal102.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass361.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper153.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper263.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal256.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal145.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard294.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal298.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic356.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal18.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass40.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass34.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass206.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic443.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass189.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal173.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal82.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass390.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper133.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal286.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass458.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal165.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic407.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic117.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass359.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal353.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass162.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal104.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass492.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard187.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass391.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass325.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic74.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass281.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic124.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass335.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass137.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass400.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal54.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic137.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic160.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass45.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal284.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass84.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass445.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard120.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal381.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal39.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper344.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal42.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal371.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal285.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass204.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper454.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal266.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass194.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic174.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic173.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper207.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass235.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal186.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass60.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal372.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal255.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper240.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass51.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic209.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass256.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal408.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass349.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper362.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal48.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass264.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic454.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal59.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper588.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic416.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass202.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal122.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal92.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass275.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic118.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic324.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass99.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass330.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass128.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper211.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic221.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic435.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard72.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass214.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard353.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass478.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal296.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal404.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass173.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal305.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard302.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper16.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal394.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass217.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal383.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal202.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic402.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper533.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass85.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass382.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal20.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal302.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic68.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper394.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal214.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass147.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal154.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic249.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal166.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal247.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper537.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic98.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic371.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper172.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper29.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass53.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass213.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal244.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass4.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal193.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass59.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal32.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal128.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass64.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass389.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard276.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper190.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass86.jpg,glass,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass208.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass259.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal94.jpg,metal,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass231.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass356.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper548.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic16.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass266.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic328.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass42.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper529.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper83.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic171.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper140.jpg,paper,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal378.jpg,metal,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal183.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard59.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass403.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass70.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic465.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal5.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic312.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic470.jpg,plastic,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper113.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass175.jpg,glass,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/cardboard/cardboard284.jpg,paper,metal
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic450.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper14.jpg,paper,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass124.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic1.jpg,plastic,glass
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal389.jpg,metal,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass438.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass178.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass181.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic127.jpg,plastic,paper
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass456.jpg,glass,plastic
+"Raw pixels + PCA + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass488.jpg,glass,paper
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass422.jpg,glass,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass134.jpg,glass,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass362.jpg,glass,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass272.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic356.jpg,plastic,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/metal/metal18.jpg,metal,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic113.jpg,plastic,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic385.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass281.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass400.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic137.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic303.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic369.jpg,plastic,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic174.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic173.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass60.jpg,glass,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/metal/metal48.jpg,metal,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic359.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass141.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic318.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic297.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass99.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic221.jpg,plastic,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic435.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/paper/paper3.jpg,paper,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass217.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic12.jpg,plastic,paper
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass147.jpg,glass,paper
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/metal/metal154.jpg,metal,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/paper/paper302.jpg,paper,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/metal/metal166.jpg,metal,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic98.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass213.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass59.jpg,glass,metal
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/paper/paper548.jpg,paper,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/metal/metal21.jpg,metal,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic171.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/glass/glass500.jpg,glass,plastic
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/metal/metal183.jpg,metal,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic465.jpg,plastic,paper
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic450.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic1.jpg,plastic,glass
+"ResNet50 feats + KNN",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic127.jpg,plastic,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass480.jpg,glass,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass134.jpg,glass,plastic
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass362.jpg,glass,plastic
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass272.jpg,glass,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic356.jpg,plastic,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal201.jpg,metal,paper
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal165.jpg,metal,plastic
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic113.jpg,plastic,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic74.jpg,plastic,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic281.jpg,plastic,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass400.jpg,glass,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic369.jpg,plastic,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic174.jpg,plastic,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic173.jpg,plastic,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal48.jpg,metal,plastic
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic454.jpg,plastic,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass99.jpg,glass,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper3.jpg,paper,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass217.jpg,glass,plastic
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic402.jpg,plastic,paper
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic68.jpg,plastic,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass147.jpg,glass,paper
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal154.jpg,metal,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal166.jpg,metal,plastic
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass213.jpg,glass,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass389.jpg,glass,plastic
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal183.jpg,metal,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic465.jpg,plastic,paper
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic206.jpg,plastic,glass
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass495.jpg,glass,metal
+"ResNet50 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic1.jpg,plastic,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass134.jpg,glass,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass272.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic356.jpg,plastic,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic443.jpg,plastic,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal173.jpg,metal,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal299.jpg,metal,paper
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal165.jpg,metal,paper
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass359.jpg,glass,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic113.jpg,plastic,paper
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass492.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass400.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic303.jpg,plastic,paper
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal67.jpg,metal,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass349.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal48.jpg,metal,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic454.jpg,plastic,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic359.jpg,plastic,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass141.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass99.jpg,glass,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper499.jpg,paper,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic221.jpg,plastic,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper3.jpg,paper,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass173.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass217.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal383.jpg,metal,paper
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal302.jpg,metal,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic68.jpg,plastic,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper394.jpg,paper,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal154.jpg,metal,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal166.jpg,metal,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic98.jpg,plastic,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass389.jpg,glass,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/paper/paper548.jpg,paper,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/metal/metal183.jpg,metal,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic465.jpg,plastic,paper
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic206.jpg,plastic,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass495.jpg,glass,plastic
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/glass/glass175.jpg,glass,metal
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic450.jpg,plastic,paper
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic1.jpg,plastic,glass
+"MobileNetV2 feats + SVM",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic127.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass134.jpg,glass,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass362.jpg,glass,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic356.jpg,plastic,metal
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal173.jpg,metal,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal165.jpg,metal,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal104.jpg,metal,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic74.jpg,plastic,metal
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass281.jpg,glass,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass400.jpg,glass,metal
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic303.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic369.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic174.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic173.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal48.jpg,metal,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass264.jpg,glass,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic454.jpg,plastic,metal
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass99.jpg,glass,metal
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic435.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/paper/paper3.jpg,paper,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass173.jpg,glass,metal
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass85.jpg,glass,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic12.jpg,plastic,paper
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic68.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass147.jpg,glass,paper
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal154.jpg,metal,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal166.jpg,metal,paper
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass213.jpg,glass,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass389.jpg,glass,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal112.jpg,metal,paper
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal378.jpg,metal,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal183.jpg,metal,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic465.jpg,plastic,paper
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/metal/metal5.jpg,metal,plastic
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic206.jpg,plastic,glass
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/glass/glass495.jpg,glass,paper
+"ResNet50 feats + LogReg",/home/user/data_dl/trashnet/dataset-resized/plastic/plastic1.jpg,plastic,glass
